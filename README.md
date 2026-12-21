@@ -65,5 +65,5 @@ This POC includes 4 custom-built, interactive features that expand upon the core
 This project is open-source and available under the MIT License.
 
 <!-- autobot:start -->
-<!-- s:1de854b5 t:2026-12-21T12:20:51.861Z a:feature planning b:7149 -->
+<!-- s:893c4f9e t:2026-12-21T12:20:56.454Z a:design discussion b:4958 -->
 <!-- autobot:end -->
